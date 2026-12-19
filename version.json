@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "download_url": "https://github.com/pfrosh/DP-key4GeniusTechNg/releases/download/v1.0.1/yorubaLogicKeyboard",
   "release_notes": "Improved Yoruba dictionary autocorrection, Unicode handling, keyboard shortcuts, settings, startup integration, and cross-platform build workflow."
 }
