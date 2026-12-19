@@ -1,0 +1,22 @@
+{
+  "version": "REPLACED_BY_TAGGED_RELEASE_WORKFLOW",
+  "download_url": "https://github.com/pfrosh/DP-key4GeniusTechNg/releases/download/vVERSION/Keyboard",
+  "release_notes": "The release workflow generates this file with exact asset URLs and SHA-256 hashes.",
+  "assets": {
+    "windows": {
+      "filename": "Keyboard.exe",
+      "url": "GENERATED_AT_RELEASE",
+      "sha256": "GENERATED_AT_RELEASE"
+    },
+    "linux": {
+      "filename": "Keyboard.deb",
+      "url": "GENERATED_AT_RELEASE",
+      "sha256": "GENERATED_AT_RELEASE"
+    },
+    "macos": {
+      "filename": "Keyboard.dmg",
+      "url": "GENERATED_AT_RELEASE",
+      "sha256": "GENERATED_AT_RELEASE"
+    }
+  }
+}
