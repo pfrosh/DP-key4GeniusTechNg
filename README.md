@@ -9,7 +9,7 @@ Nigeria Desktop keyboard (YORUBA), working to support other ethnic language
 
 Window 64bit,
 Mac, &
-Linux
+##### Linux :x:
 
 
 
