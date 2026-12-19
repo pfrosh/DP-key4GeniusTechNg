@@ -12,7 +12,7 @@ version. the latest version in today is v1.0.2, then choose your OS file
 | Version | Supported          |
 | ------- | ------------------ |
 | 1.0.2   | :white_check_mark: |
-| 1.0.1   | :X: |
+| 1.0.1   | :x: |
 | 1.0.0   | :white_check_mark: |
 
 
