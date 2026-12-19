@@ -2,7 +2,7 @@
 
 Please, avoid any misused of this application. do not download this software 
 from any other source. go to releases/download, then choose the latest 
-version. the latest version in today is v1.0.1, then choose /Keyboard
+version. the latest version in today is v1.0.2, then choose your OS file
 
 
 
@@ -11,6 +11,7 @@ version. the latest version in today is v1.0.1, then choose /Keyboard
 
 | Version | Supported          |
 | ------- | ------------------ |
+| 1.0.2   | :white_check_mark: |
 | 1.0.1   | :white_check_mark: |
 | 1.0.0   | :x:                |
 
