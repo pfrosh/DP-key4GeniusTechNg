@@ -34,3 +34,9 @@ e.g ("yoruba": "nínú",
 the yoruba word with their tone, don't forget to add the correct tones for each
 word. Every word should be documented, We focus on the greatness of our languages,
 thanks.
+
+
+
+# STATUS
+
+New Version got crashed as reported by some users and working perfect for many. working on it
