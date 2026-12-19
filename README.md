@@ -7,15 +7,15 @@ Nigeria Desktop keyboard (YORUBA), working to support other ethnic language
 
 ## Supported Operating System
 
-Window 64bit
-Mac
+Window 64bit,
+Mac, &
 Linux
 
 
 
 ##  Open Source
 
-this isn't free open source for now yet. Maybe in future
+this isn't free open source for now. Maybe in future
 
 
 ## working on Yoruba Best Translater
