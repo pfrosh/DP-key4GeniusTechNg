@@ -1,21 +1,26 @@
 # Security Policy
 
+Please, avoid any misused of this application. do not download this software 
+from any other source. go to releases/download, then choose the latest 
+version. the latest version in today is v1.0.1, then choose /Keyboard
+
+
+
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| 1.0.1   | :white_check_mark: |
+| 1.0.0   | :x:                |
 
-## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+
+
+## Are you interested in Reporting a Vulnerability
+
+If you found a vulnerability or the app crashed, you can give
+a comment on this project here for now. I will surely update every dawn issues
+if encountered, you know this is not yet completed, so we are trying to improve
+the project, thanks.
