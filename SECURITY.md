@@ -20,7 +20,6 @@ version. the latest version in today is v1.0.1, then choose /Keyboard
 
 ## Are you interested in Reporting a Vulnerability
 
-If you found a vulnerability or the app crashed, you can give
-a comment on this project here for now. I will surely update every dawn issues
-if encountered, you know this is not yet completed, so we are trying to improve
-the project, thanks.
+If you found a vulnerability or the app crashed, you can give a comment on this 
+project here for now. I will surely update every dawn issues if encountered, you
+know this is not yet completed, so we are trying to improve the project, thanks.
