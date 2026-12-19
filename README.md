@@ -7,8 +7,9 @@ Nigeria Desktop keyboard (YORUBA), working to support other ethnic language
 
 ## Supported Operating System
 
-As of now, we only had a support version for latest windows architecture like
-64bit.. the MAC version coming soon along Linux version
+Window 64bit
+Mac
+Linux
 
 
 
