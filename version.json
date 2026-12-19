@@ -1,7 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download_url": "https://github.com/pfrosh/DP-key4GeniusTechNg/releases/download/v1.0.1/Keyboard",
-  "release_notes": "Fixed bug with tone modifiers\nAdded word prediction"
+  "release_notes": "Improved Yoruba dictionary autocorrection, Unicode handling, keyboard shortcuts, settings, startup integration, and cross-platform build workflow."
 }
-
-
