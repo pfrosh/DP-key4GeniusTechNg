@@ -22,7 +22,7 @@ jobs:
       - name: Generate Checksums
         run: |
           cd downloads
-          sha256sum app.exe > checksum_windows.txt || echo "app.exe not found"
+          sha256sum yorubaKBD.exe > checksum_windows.txt || echo "yorubaKBD.exe not found"
           sha256sum app.dmg > checksum_mac.txt || echo "app.dmg not found"
           
           echo "SECURITY IDENTIFICATION:"
